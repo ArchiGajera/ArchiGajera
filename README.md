@@ -3,63 +3,47 @@
 <img width="100%" alt="Archi Gajera banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F766E,100:22D3EE&height=220&section=header&text=Archi%20Gajera&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Development%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Full%20Stack&descSize=18&descAlignY=58&animation=fadeIn" />
 
 <a href="https://github.com/ArchiGajera">
-  <img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Archi+%F0%9F%91%8B;B.Tech+CSE+Student+at+Nirma+University;Exploring+Agentic+AI+and+Modern+Web+Tech;Sharpening+DSA+in+C%2B%2B%2C+Python+and+Java;Hackathons+%7C+Open+Source+%7C+Real-World+Impact" />
+  <img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Archi+Gajera+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile;✨+Let’s+build+something+amazing!;Exploring+Agentic+AI+and+Modern+Web+Tech;Sharpening+DSA+in+C%2B%2B%2C+Python+and+Java;" />
 </a>
 
 <br/>
 
 <a href="https://github.com/ArchiGajera"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ArchiGajera-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/archi-gajera-251a35358"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ArchiGajera-0F766E?style=for-the-badge" /></a>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ArchiGajera&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
 
 </div>
 
-<h2 align="center">👩‍💻 About Me</h2>
-
-## About Me
+## 👩‍💻 About Me
 
 -  Currently strengthening my **DSA and C++ problem-solving skills**  
 -  Exploring **Python, JavaScript, and Web Development fundamentals**  
 -  Open to collaborating on **beginner-friendly open-source projects**  
 -  Reach out to me for **C++, DSA, or Competitive Programming**
 
-<h2 align="center">🛠️ Tech Stack</h2>
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<b>Languages</b><br/><br/>
+<b>Languages</b><br/>
 <img alt="C++, Python, Java, JavaScript, C" src="https://skillicons.dev/icons?i=cpp,python,java,js,c&theme=dark" />
 
-<br/><br/><b>Frontend and Backend</b><br/><br/>
+<br/><br/><b>Frontend and Backend</b><br/>
 <img alt="HTML, CSS, React, Tailwind, Node.js, Express, FastAPI" src="https://skillicons.dev/icons?i=html,css,react,tailwind,nodejs,express,fastapi&theme=dark" />
 
-<br/><br/><b>Databases</b><br/><br/>
+<br/><br/><b>Databases</b><br/>
 <img alt="MongoDB, MySQL, Supabase, Firebase" src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase&theme=dark" />
 
-<br/><br/><b>AI / ML</b><br/><br/>
+<br/><br/><b>AI / ML</b><br/>
 <img alt="PyTorch, Scikit-learn" src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
 <br/>
-<img alt="SHAP" src="https://img.shields.io/badge/SHAP-Explainable_AI-0F766E?style=for-the-badge" />
-<img alt="LLMs" src="https://img.shields.io/badge/LLMs-Generative_AI-0891B2?style=for-the-badge" />
 
-<br/><br/><b>Tools</b><br/><br/>
+<br/><br/><b>Tools</b><br/>
 <img alt="Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
-<h2 align="center">🏆 Achievements</h2>
-
-<div align="center">
-
-| 🌟 Milestone | 📌 Details |
-|:---:|:---|
-| **StoryHack 2026** | Top 10 among 250+ participants in a 48-hour hackathon |
-| **JPMorgan Chase** | Software Engineering Virtual Experience, Forage (April 2026) |
-| **Projects** | Built multiple Full Stack and AI/ML projects |
-
-</div>
-
-<h2 align="center">📊 GitHub Analytics</h2>
+## 📊 GitHub Analytics
 
 <div align="center">
 
