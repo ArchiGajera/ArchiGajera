@@ -10,6 +10,7 @@
  
 <a href="https://github.com/ArchiGajera"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ArchiGajera-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" /></a>
 <a href="https://www.linkedin.com/in/archi-gajera-251a35358"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ArchiGajera-0F766E?style=for-the-badge" /></a>
+<a href="https://codeforces.com/profile/Archi_Gajera"><img alt="Codeforces profile: Archi_Gajera" src="https://img.shields.io/badge/Codeforces-Archi__Gajera-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ArchiGajera&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
  
 </div>
@@ -88,6 +89,10 @@
  
 <div align="center">
  
+<img width="100%" alt="Archi's daily contribution animation" src="https://raw.githubusercontent.com/ArchiGajera/ArchiGajera/output/chart.svg" />
+ 
+<br/>
+ 
 <img height="180" alt="GitHub streak" src="https://streak-stats.demolab.com?user=ArchiGajera&hide_border=true&background=0D1117&ring=22D3EE&fire=2DD4BF&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
  
 <br/>
@@ -96,16 +101,17 @@
  
 </div>
  
-<!--
-LEETCODE: replace YOUR_LEETCODE_USERNAME, then delete this comment's opening and closing markers.
+## ⚔️ Codeforces
  
-<h2 align="center">🧩 LeetCode</h2>
-<p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img alt="LeetCode stats" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" />
-  </a>
-</p>
--->
+<div align="center">
+ 
+<a href="https://codeforces.com/profile/Archi_Gajera">
+  <img alt="Archi's Codeforces stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=Archi_Gajera&theme=tokyonight" />
+</a>
+ 
+<br/>
+ 
+</div>
  
 <div align="center">
  
