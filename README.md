@@ -80,7 +80,7 @@
  
 <div align="center">
  
-<img height="180" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=ArchiGajera&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=2DD4BF&text_color=C9D1D9" />
+<img height="180" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=ArchiGajera&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=2DD4BF&text_color=C9D1D9&hide_rank=true" />
 <img height="180" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArchiGajera&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" />
  
 </div>
@@ -97,7 +97,7 @@
  
 <br/>
  
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img width="100%" alt="Archi's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ArchiGajera&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
+<a href="https://github.com/ArchiGajera"><img width="100%" alt="Archi's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ArchiGajera&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
  
 </div>
  
